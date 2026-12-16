@@ -1,3 +1,9 @@
+"""
+Task:
+Write a function called are_ordered that takes a list of numbers and returns True if all
+the numbers are in ascending order, and False if they are not.
+"""
+
 nums_list = [1, 5, 10, 14, 112]
 
 def are_ordered(numbers):
