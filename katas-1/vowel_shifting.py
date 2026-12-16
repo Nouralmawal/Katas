@@ -6,17 +6,22 @@ to the right, the e would change to i, the o would change to u.
 
 """
 
-string= "hello"
+string= "nour"
 new_string=[]
-def vowel_shift(str):
-    vowels = ['a', 'e', 'i', 'o', 'u','a']
+def vowel_shift(str , num):
+    vowels = ['a', 'e', 'i', 'o', 'u']
+    for i in range(len(vowels)):
+        print (vowels[i])
     for char in str:
         if char in vowels:
-            for i in range(len(vowels) - 1):
+            for i in range(len(vowels) ):
                 if char == vowels[i]:
-                    new_string.append(vowels[i + 1])
+                    if i+num >=len(vowels):
+                        new_string.append(vowels[(i + num) % len(vowels)])
+                    else:
+                        new_string.append(vowels[i + num])
         elif char not in vowels:
             new_string.append(char)
     return ''.join(new_string)
-print(vowel_shift(string))
+print(vowel_shift(string, 2))
 
