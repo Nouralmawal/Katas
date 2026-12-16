@@ -1,3 +1,9 @@
+"""
+Write a function called count_veg that takes a list of vegetables and a string 
+naming a type of vegetable. It should return the total quantity of that type of vegetable in the list.
+
+Vegetable types can be root, leaf, legume, bulb or brassica.
+"""
 count_veg = {
     "Parsnip": {"type": "root", "quantity": 4},
     "Broccoli": {"type": "brassica", "quantity": 1},
